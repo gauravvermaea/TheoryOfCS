@@ -1,0 +1,60 @@
+# Theory of Computer Science: From First Principles
+
+Author: Gaurav Verma. Draft edition, December 2026.
+
+A nine-volume series, from foundations to research level. Each volume has a companion
+Workbook and Solutions Manual (drills, faded examples, full solutions to every exercise,
+and a self-test and cumulative review for each part). Code is in Racket, Prolog and
+Haskell throughout, with Lean from Book 3 onwards, Erlang in Book 2B Appendix B and SQL
+via SQLite. Every code listing shown in the books was run.
+
+## What is in this zip
+
+| Folder | Contents | Pages (book / companion) | Status |
+|---|---|---|---|
+| Book1A | Foundations I: book, companion, code, LaTeX source | 871 / 1094 | Complete |
+| Book1B | Foundations II: book, companion, code, LaTeX source | 811 / 874 | Complete |
+| Book2 | Limits I (2A) and Limits II (2B): books, companions, code, LaTeX source | 881 + 994 / 891 + 1118 | Complete |
+| Book3 | Structure I (3A, complete) and Structure II (3B, Parts IV–V so far): books, companions, code, LaTeX source | 623 + 366 / 619 + 325 | 3A complete; 3B in progress |
+
+Each folder's `*-code.zip` holds every program from that book; each `*-latex-source.zip`
+rebuilds the PDFs.
+
+## The series
+
+| Vol | Book | Title | Status |
+|---|---|---|---|
+| 1 | 1A | Foundations I | Complete |
+| 2 | 1B | Foundations II | Complete |
+| 3 | 2A | Limits I: Logic, Algebra, Machines and Computability | Complete |
+| 4 | 2B | Limits II: Complexity, Calculi and Systems | Complete |
+| 5 | 3A | Structure I: Logic, Types and Complexity | Complete |
+| 6 | 3B | Structure II: Algorithms, Games and Systems | Parts IV–V done; Programming Part B and Part VI to come |
+| 7 | 4 | Elective Topics: Toolkits for Research (12 electives + Research Practice appendix) | Planned |
+| 8 | 5A | Frontiers I: Solved, How They Fell (22 problems) | Planned |
+| 9 | 5B | Frontiers II: Still Open, Who Is Working on It (29 problems) | Planned |
+
+### Book 3A (complete)
+- Part I: Logic and Foundations, Deeper (Ch 1–6, Lab L1)
+- Programming Part A: Lean, Proofs as Programs (P1–P3)
+- Part II: Types, Proofs and Categories as One Theory (Ch 7–13, Lab L2)
+- Part III: Complexity at Research Level (Ch 14–19, Lab L3; Ch 19 is quantum computing)
+- Appendix A: Complex Numbers and Linear Algebra over C
+
+### Book 3B (so far)
+- Part IV: Algorithms, Randomness and Data (Ch 20–27, Lab L4)
+- Part V: Games, Decisions and Uncertainty (Ch 28–32, Lab L5)
+- Still to come: Programming Part B (Haskell III, Prolog III, Racket III), Part VI
+  Languages, Systems and Security (Ch 33–39, Lab L6), Appendix B Reading Research Papers
+
+## Known points before publication
+- This is a draft. Every unit was independently reviewed, but the series should have human
+  expert readers before formal publication, especially the research-level parts of Book 3.
+- Status claims about open problems are dated "as of 2026" and should be rechecked at
+  publication (for example the claimed 2026 proof of the Unique Games Conjecture, Book 3
+  Chapter 17, which is reported strictly as a claim).
+- Book 1A and 1B: the copyright page's series list prints "emphFoundations"; the source is
+  fixed but those two PDFs have not been rebuilt.
+- Book 2, Exercise 33.15(a) overlooks the eta-short term Lambda a. lambda f. f; Book 3
+  Corollary 7.14(e) records the correction.
+- Haskell listings were run with MicroHs, not GHC; QuickCheck property tests were not run.
