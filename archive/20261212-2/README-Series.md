@@ -1,0 +1,83 @@
+# Theory of Computer Science: From First Principles
+
+Author: Gaurav Verma. Draft edition, December 2026.
+
+A nine-volume series, from foundations to research level. Each volume has a companion
+Workbook and Solutions Manual (drills, faded examples, full solutions to every exercise,
+and a self-test and cumulative review for each part). Code is in Racket, Prolog and
+Haskell throughout, with Lean from Book 3 onwards, Erlang in Book 2B Appendix B and SQL
+via SQLite. Every code listing shown in the books was run.
+
+## What is in this zip
+
+| Folder | Contents | Pages (book / companion) | Status |
+|---|---|---|---|
+| Book1A | Foundations I: book, companion, code, LaTeX source | 871 / 1094 | Complete |
+| Book1B | Foundations II: book, companion, code, LaTeX source | 811 / 874 | Complete |
+| Book2 | Limits I (2A) and Limits II (2B): books, companions, code, LaTeX source | 881 + 994 / 891 + 1118 | Complete |
+| Book3 | Structure I (3A) and Structure II (3B): books, companions, code, LaTeX source | 623 + 623 / 619 + 614 | Complete |
+| Book4 | Elective Topics, electives E1–E8 so far: book, companion, code, LaTeX source | 512 / 462 | In progress (E1–E8 of 12) |
+
+Each folder's `*-code.zip` holds every program from that book; each `*-latex-source.zip`
+rebuilds the PDFs.
+
+## The series
+
+| Vol | Book | Title | Status |
+|---|---|---|---|
+| 1 | 1A | Foundations I | Complete |
+| 2 | 1B | Foundations II | Complete |
+| 3 | 2A | Limits I: Logic, Algebra, Machines and Computability | Complete |
+| 4 | 2B | Limits II: Complexity, Calculi and Systems | Complete |
+| 5 | 3A | Structure I: Logic, Types and Complexity | Complete |
+| 6 | 3B | Structure II: Algorithms, Games and Systems | Complete |
+| 7 | 4 | Elective Topics: Toolkits for Research (12 electives + Research Practice appendix) | E1–E8 done; E9–E12 and Appendix to come |
+| 8 | 5A | Frontiers I: Solved, How They Fell (22 problems) | Planned |
+| 9 | 5B | Frontiers II: Still Open, Who Is Working on It (29 problems) | Planned |
+
+### Book 3A (complete)
+- Part I: Logic and Foundations, Deeper (Ch 1–6, Lab L1)
+- Programming Part A: Lean, Proofs as Programs (P1–P3)
+- Part II: Types, Proofs and Categories as One Theory (Ch 7–13, Lab L2)
+- Part III: Complexity at Research Level (Ch 14–19, Lab L3; Ch 19 is quantum computing)
+- Appendix A: Complex Numbers and Linear Algebra over C
+
+### Book 3B (complete)
+- Part IV: Algorithms, Randomness and Data (Ch 20–27, Lab L4)
+- Part V: Games, Decisions and Uncertainty (Ch 28–32, Lab L5)
+- Programming Part B: Haskell III, Prolog III, Racket III (P4–P6)
+- Part VI: Languages, Systems and Security (Ch 33–39, Lab L6): compilers and type
+  inference, program verification, abstract machines, concurrency and weak memory,
+  distributed consensus, database theory, cryptography
+- Appendix B: Reading Research Papers
+
+### Book 4 (so far)
+- Elective E1 Semantics II: Scott's models of the lambda-calculus (Ch 1), abstract interpretation (Ch 2), Lab E1
+- Elective E2 Advanced Type Systems and Termination: subtyping and constraint-based inference (Ch 3),
+  ordinals, size-change and sized types (Ch 4), Lab E2
+- Elective E3 Natural-Language Processing: DCGs and unification grammars (Ch 5), probabilistic grammars
+  and sequence models (Ch 6), Lab E3
+- Elective E4 Probabilistic Machine Learning: latent-variable models, EM and MCMC (Ch 7), reinforcement
+  learning (Ch 8), Lab E4
+- Elective E5 Spectral Methods: algorithms by eigenvalues (Ch 9), random walks and electrical networks
+  (Ch 10), Lab E5
+- Elective E6 Strings and Bioinformatics: suffix trees, suffix arrays and the BWT (Ch 11), alignment and
+  phylogenetics (Ch 12), Lab E6 (uses E3's HMM algorithms)
+- Elective E7 Storage Engines and Distributed Data: inside a storage engine (Ch 13), replicated and
+  distributed data (Ch 14), Lab E7 (an LSM store and CRDTs in Erlang)
+- Elective E8 Applied Cryptography: protocols in practice (Ch 15), advanced cryptography (Ch 16), Lab E8
+- Each elective has a Starting point (what it needs from Books 1–3) and a check-up in the companion.
+  The electives are independent: read them in any order.
+
+## Known points before publication
+- This is a draft. Every unit was independently reviewed, but the series should have human
+  expert readers before formal publication, especially the research-level parts of Book 3.
+- Status claims about open problems are dated "as of 2026" and should be rechecked at
+  publication (for example the claimed 2026 proof of the Unique Games Conjecture, Book 3
+  Chapter 17, which is reported strictly as a claim).
+- Book 1A and 1B: the copyright page's series list prints "emphFoundations"; the source is
+  fixed but those two PDFs have not been rebuilt.
+- Book 2, Exercise 33.15(a) overlooks the eta-short term Lambda a. lambda f. f; Book 3
+  Corollary 7.14(e) records the correction.
+- Up to Book 3B Part V, Haskell listings were run with MicroHs, not GHC, and QuickCheck property
+  tests were not run. From Programming Part B onwards, Haskell was run with GHC 9.2.4, QuickCheck included.
